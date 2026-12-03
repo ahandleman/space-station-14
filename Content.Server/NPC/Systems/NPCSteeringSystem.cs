@@ -359,6 +359,16 @@ public sealed partial class NPCSteeringSystem : SharedNPCSteeringSystem
             return;
         }
 
+        if (_doAfter.IsRunning(steering.DoAfterId))
+        {
+            steering.LastSteerDirection = Vector2.Zero;
+            Array.Clear(steering.Interest);
+            Array.Clear(steering.Danger);
+            ResetStuck(steering, xform.Coordinates);
+            SetDirection(uid, mover, steering, Vector2.Zero, clear: false);
+            return;
+        }
+
         DebugTools.Assert(!float.IsNaN(interest[0]));
 
         // Don't steer too frequently to avoid twitchiness.
