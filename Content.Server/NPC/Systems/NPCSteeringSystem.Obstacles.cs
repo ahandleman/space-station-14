@@ -63,6 +63,7 @@ public sealed partial class NPCSteeringSystem
             return SteeringObstacleStatus.Completed;
 
         var id = component.DoAfterId;
+        var canSmash = (component.Flags & PathFlags.Smashing) != 0x0;
 
         // Still doing what we were doing before.
         var doAfterStatus = _doAfter.GetStatus(id);
@@ -72,8 +73,13 @@ public sealed partial class NPCSteeringSystem
             case DoAfterStatus.Running:
                 return SteeringObstacleStatus.Continuing;
             case DoAfterStatus.Cancelled:
-                return SteeringObstacleStatus.Failed;
+                // If you can smash, stop retrying until steering is recreated.
+                if (canSmash)
+                    component.Flags &= ~(PathFlags.Climbing | PathFlags.Prying);
+                break;
         }
+
+        component.DoAfterId = null;
 
         if (!TryComp<MapGridComponent>(poly.GraphUid, out var grid))
             return SteeringObstacleStatus.Completed;
@@ -104,7 +110,7 @@ public sealed partial class NPCSteeringSystem
             }
 
             // Couldn't normal-open the door, and can't pry. Give up.
-            if ((component.Flags & PathFlags.Prying) == 0x0)
+            if ((component.Flags & PathFlags.Prying) == 0x0 && !canSmash)
                 return SteeringObstacleStatus.Failed;
 
             foreach (var ent in obstacleEnts)
@@ -147,14 +153,17 @@ public sealed partial class NPCSteeringSystem
             }
         }
         // Try smashing obstacles.
-        else if ((component.Flags & PathFlags.Smashing) != 0x0)
+        if (canSmash)
         {
             // Check we have a weapon, can (probably) swing it, and have combat mode.
             if (!_melee.TryGetWeapon(uid, out var weaponUid, out var weaponComp) ||
-                weaponComp.NextAttack > _timing.CurTime ||
                 !TryComp<CombatModeComponent>(uid, out var combatMode))
                 return SteeringObstacleStatus.Failed;
 
+            if (weaponComp.NextAttack > _timing.CurTime)
+                return SteeringObstacleStatus.Continuing;
+
+            var wasInCombatMode = combatMode.IsInCombatMode;
             _combat.SetInCombatMode(uid, true, combatMode);
 
             var attackResult = false;
@@ -171,7 +180,7 @@ public sealed partial class NPCSteeringSystem
                 }
             }
 
-            _combat.SetInCombatMode(uid, false, combatMode);
+            _combat.SetInCombatMode(uid, wasInCombatMode, combatMode);
 
             // Blocked or the likes?
             if (!attackResult)

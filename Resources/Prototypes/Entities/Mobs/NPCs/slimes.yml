@@ -138,6 +138,14 @@
   id: BaseAdultSlimesAngry
   name: base angry slime
   components:
+  - type: HTN
+    rootTask:
+      task: SimpleHostileCompound
+    blackboard:
+      NavClimb: !type:Bool
+        true
+      NavSmash: !type:Bool
+        true
   - type: NpcFactionMember
     factions:
       - SimpleHostile

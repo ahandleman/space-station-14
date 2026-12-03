@@ -292,6 +292,12 @@
   parent: [MobSpaceBasic, BaseSlicingRefinableButchering, BaseMobDestructible]
   description: Long fangs and a glowing hood, and the alluring look begs to come closer.
   components:
+    - type: HTN
+      blackboard:
+        NavClimb: !type:Bool
+          true
+        NavSmash: !type:Bool
+          true
     - type: Sprite
       drawdepth: Mobs
       sprite: Mobs/Animals/spacecobra.rsi
