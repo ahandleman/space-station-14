@@ -1,0 +1,119 @@
+- type: entity
+  parent: FoodGlasstle
+  id: FoodPlasmaGlasstle
+  name: plasma glasstle
+  description: An evil variety of glasstle.
+  components:
+  - type: Produce
+    plantId: PlasmaGlasstlePlants
+  - type: ToolRefinable
+    refineResult:
+    - id: SheetPGlass1
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 10
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: GlassBreak
+          params:
+            volume: -4
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          ShardGlassPlasma:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: FoodCocoaPod
+  id: FoodShockolatePod
+  name: shockolate pod
+  description: A pod of shockolate beans.
+  components:
+  - type: Produce
+    plantId: ShockolatePlants
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 6
+      - ReagentId: Vitamin
+        Quantity: 3
+      - ReagentId: CocoaPowder
+        Quantity: 6
+      - ReagentId: Tazinide
+        Quantity: 2
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodShockolateBeans
+
+- type: entity
+  parent: FoodCocoaBeans
+  id: FoodShockolateBeans
+  name: shockolate beans
+  description: Chocolate with a little extra shock.
+  components:
+  - type: Produce
+    plantId: ShockolatePlants
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 6
+      - ReagentId: Vitamin
+        Quantity: 3
+      - ReagentId: CocoaPowder
+        Quantity: 6
+      - ReagentId: Tazinide
+        Quantity: 2
+
+- type: entity
+  parent: FoodKoibean
+  id: FoodEutrophicKoibean
+  name: eutrophic koibean
+  description: A sickly and green fishlike plant.
+  components:
+  - type: Produce
+    plantId: EutrophicKoibeanPlants
+
+- type: entity
+  parent: FoodLemoon
+  id: FoodGoodnightLemoon
+  name: goodnight lemoon
+  description: Eepy lemoon
+  components:
+  - type: Produce
+    plantId: GoodnightLemoonPlants
+
+- type: entity
+  parent: FoodFlyAmanita
+  id: FoodReapersBreath
+  name: reaper's breath
+  description: A decent last meal, and only a last meal.
+  components:
+  - type: Produce
+    plantId: ReapersBreathPlants
+
+- type: entity
+  parent: FoodBungo
+  id: FoodBadgo
+  name: badgo fruit
+  description: This is some baaaaad bungo.
+  components:
+  - type: Produce
+    plantId: BadgoPlants
+  - type: Edible
+    trash:
+    - FoodBadgoPit
+
+- type: entity
+  parent: FoodBungoPit
+  id: FoodBadgoPit
+  name: badgo pit
+  components:
+  - type: Seed
+    plantId: BadgoPlants

@@ -49,4 +49,10 @@ public partial struct PlantChemQuantity
     /// </summary>
     [DataField]
     public bool Inherent = true;
+
+    /// <summary>
+    /// Whether swabs can affect this chemical.
+    /// </summary>
+    [DataField]
+    public bool Swabbable = true;
 }
