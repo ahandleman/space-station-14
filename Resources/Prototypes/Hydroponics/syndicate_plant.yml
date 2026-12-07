@@ -41,6 +41,28 @@
   components:
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/cocoa.rsi
+  - type: Electrified
+    requirePower: false
+    shockDamage: 4
+    shockTime: 0.8
+    shockDelay: 1
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.5
+        density: 190
+        hard: true
+        layer:
+        - BulletImpassable
+      shock:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.5
+        hard: false
+        mask:
+        - MobLayer
   - type: PlantData
     name: seeds-shockolate-name
     packetPrototype: ShockolateSeeds
