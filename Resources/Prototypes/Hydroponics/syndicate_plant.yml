@@ -8,7 +8,7 @@
   name: plasma glasstle
   components:
   - type: Sprite
-    sprite: Objects/Specific/Hydroponics/glasstle.rsi
+    sprite: Objects/Specific/Hydroponics/plasma_glasstle.rsi
   - type: PlantData
     name: seeds-plasma-glasstle-name
     packetPrototype: PlasmaGlasstleSeeds
@@ -40,7 +40,7 @@
   name: shockolate plant
   components:
   - type: Sprite
-    sprite: Objects/Specific/Hydroponics/cocoa.rsi
+    sprite: Objects/Specific/Hydroponics/shockolate.rsi
   - type: Electrified
     requirePower: false
     shockDamage: 4
@@ -100,7 +100,7 @@
   name: eutrophic koibean plant
   components:
   - type: Sprite
-    sprite: Objects/Specific/Hydroponics/koibean.rsi
+    sprite: Objects/Specific/Hydroponics/eutrophic_koibean.rsi
   - type: PlantData
     name: seeds-eutrophic-koibean-name
     packetPrototype: EutrophicKoibeanSeeds
@@ -134,7 +134,7 @@
   name: goodnight lemoon tree
   components:
   - type: Sprite
-    sprite: Objects/Specific/Hydroponics/lemoon.rsi
+    sprite: Objects/Specific/Hydroponics/goodnight_lemoon.rsi
   - type: PlantData
     name: seeds-goodnight-lemoon-name
     packetPrototype: GoodnightLemoonSeeds
@@ -171,7 +171,7 @@
   name: reaper's breath
   components:
   - type: Sprite
-    sprite: Objects/Specific/Hydroponics/fly_amanita.rsi
+    sprite: Objects/Specific/Hydroponics/reapers_breath.rsi
   - type: PlantData
     noun: seeds-noun-spores
     name: seeds-reapers-breath-name
@@ -207,7 +207,7 @@
   name: badgo plant
   components:
   - type: Sprite
-    sprite: Objects/Specific/Hydroponics/bungo.rsi
+    sprite: Objects/Specific/Hydroponics/badgo.rsi
   - type: PlantData
     name: seeds-badgo-name
     packetPrototype: BadgoSeeds

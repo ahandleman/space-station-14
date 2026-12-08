@@ -6,6 +6,10 @@
   components:
   - type: Produce
     plantId: PlasmaGlasstlePlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/plasma_glasstle.rsi
+  - type: Item
+    sprite: Objects/Specific/Hydroponics/plasma_glasstle.rsi
   - type: ToolRefinable
     refineResult:
     - id: SheetPGlass1
@@ -36,6 +40,8 @@
   components:
   - type: Produce
     plantId: ShockolatePlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/shockolate.rsi
   - type: Solution
     solution:
       reagents:
@@ -59,6 +65,8 @@
   components:
   - type: Produce
     plantId: ShockolatePlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/shockolate.rsi
   - type: Solution
     solution:
       reagents:
@@ -79,6 +87,8 @@
   components:
   - type: Produce
     plantId: EutrophicKoibeanPlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/eutrophic_koibean.rsi
 
 - type: entity
   parent: [ FoodLemoon, BaseSyndicateContraband ]
@@ -88,6 +98,8 @@
   components:
   - type: Produce
     plantId: GoodnightLemoonPlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/goodnight_lemoon.rsi
 
 - type: entity
   parent: [ FoodFlyAmanita, BaseSyndicateContraband ]
@@ -97,6 +109,8 @@
   components:
   - type: Produce
     plantId: ReapersBreathPlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/reapers_breath.rsi
 
 - type: entity
   parent: [ FoodBungo, BaseSyndicateContraband ]
@@ -106,6 +120,8 @@
   components:
   - type: Produce
     plantId: BadgoPlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/badgo.rsi
   - type: Edible
     trash:
     - FoodBadgoPit
@@ -117,3 +133,5 @@
   components:
   - type: Seed
     plantId: BadgoPlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/badgo.rsi
