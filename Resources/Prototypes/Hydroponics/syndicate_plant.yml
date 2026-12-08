@@ -2,7 +2,7 @@
 # are copied from the source plants. These varieties have no mutation links.
 
 - type: entity
-  parent: BasePlant
+  parent: [ BasePlant, BaseSyndicateContraband ]
   id: PlasmaGlasstlePlants
   categories: [HideSpawnMenu]
   name: plasma glasstle
@@ -34,7 +34,7 @@
         swabbable: false
 
 - type: entity
-  parent: BasePlant
+  parent: [ BasePlant, BaseSyndicateContraband ]
   id: ShockolatePlants
   categories: [HideSpawnMenu]
   name: shockolate plant
@@ -94,7 +94,7 @@
         swabbable: false
 
 - type: entity
-  parent: BasePlant
+  parent: [ BasePlant, BaseSyndicateContraband ]
   id: EutrophicKoibeanPlants
   categories: [HideSpawnMenu]
   name: eutrophic koibean plant
@@ -128,7 +128,7 @@
         swabbable: false
 
 - type: entity
-  parent: BasePlant
+  parent: [ BasePlant, BaseSyndicateContraband ]
   id: GoodnightLemoonPlants
   categories: [HideSpawnMenu]
   name: goodnight lemoon tree
@@ -165,7 +165,7 @@
         swabbable: false
 
 - type: entity
-  parent: BasePlant
+  parent: [ BasePlant, BaseSyndicateContraband ]
   id: ReapersBreathPlants
   categories: [HideSpawnMenu]
   name: reaper's breath
@@ -201,7 +201,7 @@
         swabbable: false
 
 - type: entity
-  parent: BasePlant
+  parent: [ BasePlant, BaseSyndicateContraband ]
   id: BadgoPlants
   categories: [HideSpawnMenu]
   name: badgo plant

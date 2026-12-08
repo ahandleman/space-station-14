@@ -1,5 +1,5 @@
 - type: entity
-  parent: FoodGlasstle
+  parent: [ FoodGlasstle, BaseSyndicateContraband ]
   id: FoodPlasmaGlasstle
   name: plasma glasstle
   description: An evil variety of glasstle.
@@ -29,7 +29,7 @@
         acts: [ "Destruction" ]
 
 - type: entity
-  parent: FoodCocoaPod
+  parent: [ FoodCocoaPod, BaseSyndicateContraband ]
   id: FoodShockolatePod
   name: shockolate pod
   description: A pod of shockolate beans.
@@ -52,7 +52,7 @@
     - id: FoodShockolateBeans
 
 - type: entity
-  parent: FoodCocoaBeans
+  parent: [ FoodCocoaBeans, BaseSyndicateContraband ]
   id: FoodShockolateBeans
   name: shockolate beans
   description: Chocolate with a little extra shock.
@@ -72,7 +72,7 @@
         Quantity: 2
 
 - type: entity
-  parent: FoodKoibean
+  parent: [ FoodKoibean, BaseSyndicateContraband ]
   id: FoodEutrophicKoibean
   name: eutrophic koibean
   description: A sickly and green fishlike plant.
@@ -81,7 +81,7 @@
     plantId: EutrophicKoibeanPlants
 
 - type: entity
-  parent: FoodLemoon
+  parent: [ FoodLemoon, BaseSyndicateContraband ]
   id: FoodGoodnightLemoon
   name: goodnight lemoon
   description: Eepy lemoon
@@ -90,7 +90,7 @@
     plantId: GoodnightLemoonPlants
 
 - type: entity
-  parent: FoodFlyAmanita
+  parent: [ FoodFlyAmanita, BaseSyndicateContraband ]
   id: FoodReapersBreath
   name: reaper's breath
   description: A decent last meal, and only a last meal.
@@ -99,7 +99,7 @@
     plantId: ReapersBreathPlants
 
 - type: entity
-  parent: FoodBungo
+  parent: [ FoodBungo, BaseSyndicateContraband ]
   id: FoodBadgo
   name: badgo fruit
   description: This is some baaaaad bungo.
@@ -111,7 +111,7 @@
     - FoodBadgoPit
 
 - type: entity
-  parent: FoodBungoPit
+  parent: [ FoodBungoPit, BaseSyndicateContraband ]
   id: FoodBadgoPit
   name: badgo pit
   components:

@@ -1,5 +1,5 @@
 - type: entity
-  parent: GlasstleSeeds
+  parent: [ GlasstleSeeds, BaseSyndicateContraband ]
   id: PlasmaGlasstleSeeds
   name: packet of plasma glasstle seeds
   components:
@@ -7,7 +7,7 @@
     plantId: PlasmaGlasstlePlants
 
 - type: entity
-  parent: CocoaSeeds
+  parent: [ CocoaSeeds, BaseSyndicateContraband ]
   id: ShockolateSeeds
   name: packet of shockolate seeds
   components:
@@ -15,7 +15,7 @@
     plantId: ShockolatePlants
 
 - type: entity
-  parent: KoibeanSeeds
+  parent: [ KoibeanSeeds, BaseSyndicateContraband ]
   id: EutrophicKoibeanSeeds
   name: packet of eutrophic koibean seeds
   components:
@@ -23,7 +23,7 @@
     plantId: EutrophicKoibeanPlants
 
 - type: entity
-  parent: LemoonSeeds
+  parent: [ LemoonSeeds, BaseSyndicateContraband ]
   id: GoodnightLemoonSeeds
   name: packet of goodnight lemoon seeds
   components:
@@ -31,7 +31,7 @@
     plantId: GoodnightLemoonPlants
 
 - type: entity
-  parent: FlyAmanitaSeeds
+  parent: [ FlyAmanitaSeeds, BaseSyndicateContraband ]
   id: ReapersBreathSeeds
   name: packet of reaper's breath spores
   components:
@@ -39,7 +39,7 @@
     plantId: ReapersBreathPlants
 
 - type: entity
-  parent: BungoSeeds
+  parent: [ BungoSeeds, BaseSyndicateContraband ]
   id: BadgoSeeds
   name: packet of badgo seeds
   components:

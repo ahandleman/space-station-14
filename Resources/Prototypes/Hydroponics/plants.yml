@@ -785,7 +785,7 @@
         potencyDivisor: 25
 
 - type: entity
-  parent: BasePlant
+  parent: [ BasePlant, BaseMajorContraband ]
   id: KillerTomatoPlants
   categories: [HideSpawnMenu]
   name: tomato killer plant
@@ -1326,7 +1326,7 @@
         potencyDivisor: 4
 
 - type: entity
-  parent: BasePlant
+  parent: [ BasePlant, BaseMajorContraband ]
   id: DeathNettlePlants
   categories: [HideSpawnMenu]
   name: death nettle
@@ -1803,7 +1803,7 @@
         potencyDivisor: 20
 
 - type: entity
-  parent: BasePlant
+  parent: [ BasePlant, BaseSyndicateContraband ]
   id: GatfruitPlants
   categories: [HideSpawnMenu]
   name: gatfruit tree
