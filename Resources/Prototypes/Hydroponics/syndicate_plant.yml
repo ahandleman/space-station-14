@@ -23,10 +23,10 @@
     growthStages: 3
   - type: PlantChemicals
     chemicals:
-      Razorium:
-        min: 1
-        max: 25
-        potencyDivisor: 4
+      Plasma:
+        min: 2
+        max: 5
+        potencyDivisor: 30
       Stimulants: # Hyperzine
         min: 2
         max: 5
