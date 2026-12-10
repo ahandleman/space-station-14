@@ -131,6 +131,11 @@
   id: FoodBadgoPit
   name: badgo pit
   components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Lead
+        Quantity: 3
   - type: Seed
     plantId: BadgoPlants
   - type: Sprite
