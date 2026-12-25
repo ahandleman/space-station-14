@@ -383,7 +383,7 @@
       sprite: Objects/Specific/Hydroponics/nettle.rsi
 
 - type: entity
-  parent: SeedBase
+  parent: [ SeedBase, BaseMajorContraband ]
   name: packet of death nettle seeds
   description: "Handle with very thick gloves."
   id: DeathNettleSeeds
@@ -810,7 +810,7 @@
     sprite: Objects/Specific/Hydroponics/shadowflower.rsi
 
 - type: entity
-  parent: [ GlasstleSeeds, BaseSyndicateContraband ]
+  parent: [ SeedBase, BaseSyndicateContraband ]
   id: PlasmaGlasstleSeeds
   name: packet of plasma glasstle seeds
   components:
@@ -820,7 +820,7 @@
     sprite: Objects/Specific/Hydroponics/plasma_glasstle.rsi
 
 - type: entity
-  parent: [ KoibeanSeeds, BaseSyndicateContraband ]
+  parent: [ SeedBase, BaseSyndicateContraband ]
   id: EutrophicKoibeanSeeds
   name: packet of eutrophic koibean seeds
   components:
@@ -830,7 +830,7 @@
     sprite: Objects/Specific/Hydroponics/eutrophic_koibean.rsi
 
 - type: entity
-  parent: [ BungoSeeds, BaseSyndicateContraband ]
+  parent: [ SeedBase, BaseSyndicateContraband ]
   id: BadgoSeeds
   name: packet of badgo seeds
   components:

@@ -3006,7 +3006,7 @@
     - Flower
 
 - type: entity
-  parent: [ FoodGlasstle, BaseSyndicateContraband ]
+  parent: [ SolutionSmall, FoodProduceBase, BaseSyndicateContraband ]
   id: FoodPlasmaGlasstle
   name: plasma glasstle
   description: An evil variety of glasstle.
@@ -3023,7 +3023,15 @@
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/plasma_glasstle.rsi
   - type: Item
+    size: Small
     sprite: Objects/Specific/Hydroponics/plasma_glasstle.rsi
+    heldPrefix: produce
+  - type: FlavorProfile
+    flavors:
+    - sharp
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Inorganic
   - type: ToolRefinable
     refineResult:
     - id: SheetPGlass1
@@ -3045,9 +3053,24 @@
             max: 1
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
+  - type: DamageOnHit
+    damage:
+      types:
+        Blunt: 10
+  - type: MeleeWeapon
+    wideAnimationRotation: 60
+    damage:
+      types:
+        Slash: 15
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: FoodSequenceElement
+    entries:
+      Taco: PlasmaGlasstle
+      Burger: PlasmaGlasstle
 
 - type: entity
-  parent: [ FoodKoibean, BaseSyndicateContraband ]
+  parent: [ ProduceBaseRuminant, BaseSyndicateContraband ]
   id: FoodEutrophicKoibean
   name: eutrophic koibean
   description: A sickly and green fishlike plant.
@@ -3068,9 +3091,16 @@
         Quantity: 2
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/eutrophic_koibean.rsi
+  - type: Tag
+    tags:
+    - Vegetable
+  - type: FoodSequenceElement
+    entries:
+      Taco: EutrophicKoibean
+      Burger: EutrophicKoibean
 
 - type: entity
-  parent: [ FoodBungo, BaseSyndicateContraband ]
+  parent: [ FoodProduceBase, BaseSlicingRefinable, BaseSyndicateContraband ]
   id: FoodBadgo
   name: badgo fruit
   description: This is some baaaaad bungo.
@@ -3086,21 +3116,47 @@
         Quantity: 2
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/badgo.rsi
+  - type: FlavorProfile
+    flavors:
+    - bungo
   - type: Edible
     trash:
     - FoodBadgoPit
+  - type: ToolRefinable
+    refineResult: [] # Spawns trash on refine
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: JuiceBungo
+        Quantity: 10
+  - type: Tag
+    tags:
+    - Fruit
+  - type: FoodSequenceElement
+    entries:
+      Taco: Badgo
+      Burger: Badgo
 
 - type: entity
-  parent: [ FoodBungoPit, BaseSyndicateContraband ]
+  parent: [ FoodInjectableBase, BaseSyndicateContraband ]
   id: FoodBadgoPit
   name: badgo pit
   components:
   - type: Solution
     solution:
+      maxVol: 7.5
       reagents:
       - ReagentId: Lead
         Quantity: 3
+  - type: Extractable
+    grindableSolutionName: food
   - type: Seed
     plantId: BadgoPlants
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/badgo.rsi
+    state: pit
+  - type: Tag
+    tags:
+    - Recyclable
+    - Trash
+  - type: BadFood
