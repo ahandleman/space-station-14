@@ -3013,6 +3013,13 @@
   components:
   - type: Produce
     plantId: PlasmaGlasstlePlants
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Plasma
+        Quantity: 2
+      - ReagentId: Stimulants
+        Quantity: 2
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/plasma_glasstle.rsi
   - type: Item
@@ -3047,6 +3054,18 @@
   components:
   - type: Produce
     plantId: EutrophicKoibeanPlants
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 1
+      - ReagentId: Lexorin
+        Quantity: 2
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Lexorin
+        Quantity: 2
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/eutrophic_koibean.rsi
 
@@ -3058,6 +3077,13 @@
   components:
   - type: Produce
     plantId: BadgoPlants
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 5
+      - ReagentId: Vestine
+        Quantity: 2
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/badgo.rsi
   - type: Edible
