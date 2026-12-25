@@ -808,3 +808,33 @@
     plantId: ShadowflowerPlants
   - type: Sprite
     sprite: Objects/Specific/Hydroponics/shadowflower.rsi
+
+- type: entity
+  parent: [ GlasstleSeeds, BaseSyndicateContraband ]
+  id: PlasmaGlasstleSeeds
+  name: packet of plasma glasstle seeds
+  components:
+  - type: Seed
+    plantId: PlasmaGlasstlePlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/plasma_glasstle.rsi
+
+- type: entity
+  parent: [ KoibeanSeeds, BaseSyndicateContraband ]
+  id: EutrophicKoibeanSeeds
+  name: packet of eutrophic koibean seeds
+  components:
+  - type: Seed
+    plantId: EutrophicKoibeanPlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/eutrophic_koibean.rsi
+
+- type: entity
+  parent: [ BungoSeeds, BaseSyndicateContraband ]
+  id: BadgoSeeds
+  name: packet of badgo seeds
+  components:
+  - type: Seed
+    plantId: BadgoPlants
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/badgo.rsi
