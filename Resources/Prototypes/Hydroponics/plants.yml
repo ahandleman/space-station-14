@@ -2653,3 +2653,110 @@
         min: 1
         max: 5
         potencyDivisor: 20
+
+# Vestine plants
+
+- type: entity
+  parent: [ BasePlant, BaseSyndicateContraband ]
+  id: PlasmaGlasstlePlants
+  categories: [HideSpawnMenu]
+  name: plasma glasstle
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/plasma_glasstle.rsi
+  - type: PlantData
+    name: seeds-plasma-glasstle-name
+    packetPrototype: PlasmaGlasstleSeeds
+    productPrototypes: [ FoodPlasmaGlasstle ]
+    mutationPrototypes: []
+  - type: Plant
+    lifespan: 25
+    maturation: 10
+    production: 3
+    yield: 3
+    potency: 10
+    growthStages: 3
+  - type: PlantChemicals
+    chemicals:
+      Plasma:
+        min: 2
+        max: 5
+        potencyDivisor: 30
+      Stimulants: # Hyperzine
+        min: 2
+        max: 5
+        potencyDivisor: 30
+        swabbable: false
+
+- type: entity
+  parent: [ BasePlant, BaseSyndicateContraband ]
+  id: EutrophicKoibeanPlants
+  categories: [HideSpawnMenu]
+  name: eutrophic koibean plant
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/eutrophic_koibean.rsi
+  - type: PlantData
+    name: seeds-eutrophic-koibean-name
+    packetPrototype: EutrophicKoibeanSeeds
+    productPrototypes: [ FoodEutrophicKoibean ]
+    mutationPrototypes: []
+  - type: Plant
+    lifespan: 25
+    maturation: 6
+    production: 6
+    yield: 3
+    potency: 5
+    growthStages: 3
+  - type: PlantGrowth
+    nutrientConsumption: 0.4
+  - type: PlantChemicals
+    chemicals:
+      Nutriment:
+        min: 1
+        max: 5
+        potencyDivisor: 20
+      Lexorin:
+        min: 2
+        max: 4
+        potencyDivisor: 40
+        swabbable: false
+
+- type: entity
+  parent: [ BasePlant, BaseSyndicateContraband ]
+  id: BadgoPlants
+  categories: [HideSpawnMenu]
+  name: badgo plant
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Hydroponics/badgo.rsi
+  - type: PlantData
+    name: seeds-badgo-name
+    packetPrototype: BadgoSeeds
+    productPrototypes: [ FoodBadgo ]
+    mutationPrototypes: []
+  - type: Plant
+    lifespan: 50
+    maturation: 8
+    production: 6
+    yield: 3
+    potency: 10
+    growthStages: 3
+  - type: PlantHarvest
+    harvestRepeat: Repeat
+  - type: PlantGrowth
+    waterConsumption: 0.6
+  - type: PlantAtmospheric
+    lowHeatTolerance: 288 # 15°C
+    highHeatTolerance: 308 # 35°C
+  - type: PlantChemicals
+    chemicals:
+      Nutriment:
+        min: 5
+        max: 10
+        potencyDivisor: 20
+      Vestine:
+        min: 2
+        max: 5
+        potencyDivisor: 30
+        swabbable: false
