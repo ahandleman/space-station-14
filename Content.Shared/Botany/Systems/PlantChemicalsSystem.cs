@@ -52,7 +52,7 @@ public sealed partial class PlantChemicalsSystem : EntitySystem
 
         if (TryGetChemical(ent, chemicalId, out var value))
         {
-            seedChemQuantity.Swabbable = value.Swabbable;
+            seedChemQuantity.PollinationProtected = value.PollinationProtected;
 
             // If the value already exists, take the max of the two mins,
             // then add the amount to the old max

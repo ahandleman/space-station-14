@@ -1170,6 +1170,15 @@
   tags:
   - Fruit
 
+- type: foodSequenceElement
+  id: PlasmaGlasstleBurger
+  name: food-sequence-burger-content-plasma-glasstle
+  sprites:
+  - sprite: Objects/Specific/Hydroponics/plasma_glasstle.rsi
+    state: produce
+  tags:
+  - Fruit
+
 # FlyAmanita
 
 - type: foodSequenceElement
@@ -1284,6 +1293,15 @@
 - type: foodSequenceElement
   id: EutrophicKoibean
   name: food-sequence-content-eutrophic-koibean
+  sprites:
+  - sprite: Objects/Specific/Hydroponics/eutrophic_koibean.rsi
+    state: produce
+  tags:
+  - Fruit
+
+- type: foodSequenceElement
+  id: EutrophicKoibeanBurger
+  name: food-sequence-burger-content-eutrophic-koibean
   sprites:
   - sprite: Objects/Specific/Hydroponics/eutrophic_koibean.rsi
     state: produce

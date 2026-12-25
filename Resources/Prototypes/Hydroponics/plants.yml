@@ -2686,7 +2686,7 @@
         min: 2
         max: 5
         potencyDivisor: 30
-        swabbable: false
+        pollinationProtected: true
 
 - type: entity
   parent: [ BasePlant, BaseSyndicateContraband ]
@@ -2720,7 +2720,7 @@
         min: 2
         max: 4
         potencyDivisor: 40
-        swabbable: false
+        pollinationProtected: true
 
 - type: entity
   parent: [ BasePlant, BaseSyndicateContraband ]
@@ -2759,4 +2759,4 @@
         min: 2
         max: 5
         potencyDivisor: 30
-        swabbable: false
+        pollinationProtected: true

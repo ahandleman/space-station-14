@@ -3067,7 +3067,7 @@
   - type: FoodSequenceElement
     entries:
       Taco: PlasmaGlasstle
-      Burger: PlasmaGlasstle
+      Burger: PlasmaGlasstleBurger
 
 - type: entity
   parent: [ ProduceBaseRuminant, BaseSyndicateContraband ]
@@ -3097,7 +3097,7 @@
   - type: FoodSequenceElement
     entries:
       Taco: EutrophicKoibean
-      Burger: EutrophicKoibean
+      Burger: EutrophicKoibeanBurger
 
 - type: entity
   parent: [ FoodProduceBase, BaseSlicingRefinable, BaseSyndicateContraband ]
