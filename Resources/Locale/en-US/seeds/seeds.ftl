@@ -80,5 +80,5 @@ seeds-sunflower-name = sunflower
 seeds-solarflower-name = solarflower
 seeds-shadowflower-name = shadowflower
 seeds-plasma-glasstle-name = plasma glasstle
-seeds-eutrophic-koibean-name = eutrophic koibeans
+seeds-eutrophic-koibean-name = eutrophic koibean
 seeds-badgo-name = badgo
